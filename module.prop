@@ -1,0 +1,6 @@
+id=oppo_r7_usb_debug_timeout
+name=OPPO R7 USB Debugging Timeout Fix
+version=1.0.0
+versionCode=1
+author=xusu616,rD227,Guacamole
+description=Disables the ColorOS 3.0 USB debugging idle timer on R7_11_C.01_160623.
